@@ -2849,6 +2849,12 @@ If the driver has already set up classic queue indicators via the
 CCW_CMD_SET_IND command, the device MUST post a unit check with
 command reject to any subsequent CCW_CMD_SET_IND_ADAPTER command.
 
+\drivernormative{\subparagraph}{Setting Up Two-Stage Queue Indicators}{Virtio Transport Options / Virtio over channel I/O / Device Initialization / Setting Up Indicators / Setting Up Two-Stage Queue Indicators}
+The driver MUST ensure that both the summary indicator and the device
+indicator area are writeable by the device. In particular, the driver
+MUST ensure that a device indicator bit is writeable for each virtqueue
+that the device provides.
+
 \paragraph{Legacy Interfaces: A Note on Setting Up Indicators}\label{sec:Virtio Transport Options / Virtio over channel I/O / Device Initialization / Setting Up Indicators / Legacy Interfaces: A Note on Setting Up Indicators}
 
 In some cases, legacy devices will only support classic queue indicators;
