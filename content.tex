@@ -2792,6 +2792,11 @@ If the driver has already set up two-staged queue indicators via the
 CCW_CMD_SET_IND_ADAPTER command, the device MUST post a unit check
 with command reject to any subsequent CCW_CMD_SET_IND command.
 
+If the device cannot notify the driver for all of the queues it
+provides via classic queue indicators (i.e. if it provides more than
+64 queues), it MUST post a unit check with command reject to
+CCW_CMD_SET_IND.
+
 \paragraph{Setting Up Configuration Change Indicators}\label{sec:Virtio Transport Options / Virtio over channel I/O / Device Initialization / Setting Up Indicators / Setting Up Configuration Change Indicators}
 
 Indicators for configuration change host->guest notification are
