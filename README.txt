@@ -1,3 +1,9 @@
+***NOTE***
+
+This repository is no longer updated. The new location is
+
+https://github.com/oasis-tcs/virtio-spec
+
 This is one component of a Work Product that also includes:
 
     Abstract: abstract.tex
